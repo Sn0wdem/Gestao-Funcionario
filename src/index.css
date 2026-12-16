@@ -2,11 +2,11 @@
   color-scheme: light;
 
   /* Brand */
-  --sidia-blue: #002299;
-  --sidia-blue-dark: #00176b;
-  --sidia-blue-light: #eef2ff;
-  --sidia-green: #00d632;
-  --sidia-green-text: #047857;
+  --brand-blue: #002299;
+  --brand-blue-dark: #00176b;
+  --brand-blue-light: #eef2ff;
+  --brand-green: #00d632;
+  --brand-green-text: #047857;
 
   /* Neutrals — crisp editorial canvas */
   --bg-page: #f6f7fb;
@@ -43,19 +43,19 @@
   --color-text-secondary: var(--text-secondary);
   --color-text-muted: #64748b;
 
-  --color-primary: var(--sidia-blue);
-  --color-primary-hover: var(--sidia-blue-dark);
-  --color-primary-soft: var(--sidia-blue-light);
+  --color-primary: var(--brand-blue);
+  --color-primary-hover: var(--brand-blue-dark);
+  --color-primary-soft: var(--brand-blue-light);
   --color-primary-ring: rgba(0, 34, 153, 0.14);
   --color-on-primary: #ffffff;
 
-  --color-accent-green: var(--sidia-green-text);
-  --color-accent-green-bright: var(--sidia-green);
+  --color-accent-green: var(--brand-green-text);
+  --color-accent-green-bright: var(--brand-green);
   --color-accent-green-soft: #ecfdf5;
 
   --color-accent-pink: #047857;
   --color-accent-pink-soft: #ecfdf5;
-  --color-accent-emerald: var(--sidia-green-text);
+  --color-accent-emerald: var(--brand-green-text);
   --color-accent-emerald-soft: #ecfdf5;
   --color-accent-amber: #b45309;
   --color-accent-amber-soft: #fffbeb;
