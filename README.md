@@ -46,7 +46,7 @@ Aplicação web desenvolvida em **React 19 + TypeScript + Vite** consumindo inte
 
 ### Opção 1 — Localmente com Node.js
 
-Pré-requisito: **Node.js 20+** instalado.
+Pré-requisito: **Node.js 22+** (22.12 ou superior) instalado.
 
 ```bash
 # 1. Clonar o repositório
