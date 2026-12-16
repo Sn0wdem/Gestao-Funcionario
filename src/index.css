@@ -1,0 +1,245 @@
+:root {
+  color-scheme: light;
+
+  /* Brand */
+  --sidia-blue: #002299;
+  --sidia-blue-dark: #00176b;
+  --sidia-blue-light: #eef2ff;
+  --sidia-green: #00d632;
+  --sidia-green-text: #047857;
+
+  /* Neutrals — crisp editorial canvas */
+  --bg-page: #f6f7fb;
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #e5e7eb;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Semantic tokens */
+  --color-bg: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-header-bg: rgba(255, 255, 255, 0.84);
+  --color-row-hover: rgba(15, 23, 42, 0.028);
+  --color-border: var(--border-subtle);
+  --color-border-strong: #cbd5e1;
+
+  --color-text: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: #64748b;
+
+  --color-primary: var(--sidia-blue);
+  --color-primary-hover: var(--sidia-blue-dark);
+  --color-primary-soft: var(--sidia-blue-light);
+  --color-primary-ring: rgba(0, 34, 153, 0.14);
+  --color-on-primary: #ffffff;
+
+  --color-accent-green: var(--sidia-green-text);
+  --color-accent-green-bright: var(--sidia-green);
+  --color-accent-green-soft: #ecfdf5;
+
+  --color-accent-pink: #047857;
+  --color-accent-pink-soft: #ecfdf5;
+  --color-accent-emerald: var(--sidia-green-text);
+  --color-accent-emerald-soft: #ecfdf5;
+  --color-accent-amber: #b45309;
+  --color-accent-amber-soft: #fffbeb;
+
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+  --color-danger-border: #fecaca;
+
+  --color-backdrop: rgba(15, 23, 42, 0.52);
+  --color-login-bg-start: #eef2ff;
+  --color-login-bg-mid: #f6f7fb;
+  --color-login-bg-end: #ecfdf5;
+  --color-skeleton-base: #e5e7eb;
+  --color-skeleton-shine: #f3f4f6;
+
+  /* Chart tokens */
+  --chart-grid: rgba(148, 163, 184, 0.22);
+  --chart-tick: #64748b;
+  --chart-tick-strong: #334155;
+  --chart-male: #002299;
+  --chart-female: #047857;
+  --chart-bar-default: #002299;
+  --chart-bar-active: #047857;
+
+  /* Layered Elevation */
+  --surface-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04),
+    0 1px 1px rgba(15, 23, 42, 0.02);
+  --shadow-sm: 0 4px 12px -2px rgba(15, 23, 42, 0.06),
+    0 2px 4px -2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 18px 36px -10px rgba(15, 23, 42, 0.12),
+    0 6px 14px -6px rgba(15, 23, 42, 0.06);
+
+  /* Layout */
+  --container-max: 1320px;
+  --header-height: 62px;
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root.dark {
+  color-scheme: dark;
+
+  /* All Black OLED Obsidian Palette */
+  --bg-page: #000000;
+  --bg-surface: #0a0a0c;
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d8;
+  --border-subtle: rgba(255, 255, 255, 0.11);
+
+  --color-bg: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-surface-elevated: #111114;
+  --color-surface-muted: #141418;
+  --color-header-bg: rgba(0, 0, 0, 0.84);
+  --color-row-hover: rgba(255, 255, 255, 0.045);
+  --color-border: var(--border-subtle);
+  --color-border-strong: rgba(255, 255, 255, 0.22);
+
+  --color-text: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: #a1a1aa;
+
+  /* High-legibility luminous accents on pure black */
+  --color-primary: #6ea8ff;
+  --color-primary-hover: #93c5fd;
+  --color-primary-soft: rgba(110, 168, 255, 0.14);
+  --color-primary-ring: rgba(110, 168, 255, 0.3);
+  --color-on-primary: #030712;
+
+  --color-accent-green: #38e878;
+  --color-accent-green-bright: #38e878;
+  --color-accent-green-soft: rgba(56, 232, 120, 0.13);
+
+  --color-accent-pink: #38e878;
+  --color-accent-pink-soft: rgba(56, 232, 120, 0.13);
+  --color-accent-emerald: #38e878;
+  --color-accent-emerald-soft: rgba(56, 232, 120, 0.13);
+  --color-accent-amber: #fcd34d;
+  --color-accent-amber-soft: rgba(252, 211, 77, 0.13);
+
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.14);
+  --color-danger-border: rgba(248, 113, 113, 0.36);
+
+  --color-backdrop: rgba(0, 0, 0, 0.82);
+  --color-login-bg-start: #000000;
+  --color-login-bg-mid: #000000;
+  --color-login-bg-end: #050806;
+  --color-skeleton-base: #141418;
+  --color-skeleton-shine: #1f1f26;
+
+  --chart-grid: rgba(255, 255, 255, 0.08);
+  --chart-tick: #a1a1aa;
+  --chart-tick-strong: #e4e4e7;
+  --chart-male: #6ea8ff;
+  --chart-female: #38e878;
+  --chart-bar-default: #6ea8ff;
+  --chart-bar-active: #38e878;
+
+  /* Top specular light edge for pure black surfaces */
+  --surface-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.075);
+  --shadow-xs: var(--surface-highlight), 0 1px 2px rgba(0, 0, 0, 0.7);
+  --shadow-sm: var(--surface-highlight), 0 8px 20px -6px rgba(0, 0, 0, 0.85);
+  --shadow-md: var(--surface-highlight), 0 24px 48px -12px rgba(0, 0, 0, 0.95);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+:root.dark body {
+  letter-spacing: 0.008em;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 56px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
